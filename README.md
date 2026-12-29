@@ -1,0 +1,2 @@
+# copilotchat
+copilot chat vsix
